@@ -91,6 +91,7 @@
 | [0257-binary-tree-paths](https://github.com/payaljaiswalbdh/Solved_leetcode_ques_/tree/master/0257-binary-tree-paths) |
 | [0290-word-pattern](https://github.com/payaljaiswalbdh/Solved_leetcode_ques_/tree/master/0290-word-pattern) |
 | [0345-reverse-vowels-of-a-string](https://github.com/payaljaiswalbdh/Solved_leetcode_ques_/tree/master/0345-reverse-vowels-of-a-string) |
+| [0387-first-unique-character-in-a-string](https://github.com/payaljaiswalbdh/Solved_leetcode_ques_/tree/master/0387-first-unique-character-in-a-string) |
 | [0392-is-subsequence](https://github.com/payaljaiswalbdh/Solved_leetcode_ques_/tree/master/0392-is-subsequence) |
 | [0394-decode-string](https://github.com/payaljaiswalbdh/Solved_leetcode_ques_/tree/master/0394-decode-string) |
 | [0395-longest-substring-with-at-least-k-repeating-characters](https://github.com/payaljaiswalbdh/Solved_leetcode_ques_/tree/master/0395-longest-substring-with-at-least-k-repeating-characters) |
@@ -118,6 +119,7 @@
 |  |
 | ------- |
 | [0347-top-k-frequent-elements](https://github.com/payaljaiswalbdh/Solved_leetcode_ques_/tree/master/0347-top-k-frequent-elements) |
+| [0387-first-unique-character-in-a-string](https://github.com/payaljaiswalbdh/Solved_leetcode_ques_/tree/master/0387-first-unique-character-in-a-string) |
 | [1657-determine-if-two-strings-are-close](https://github.com/payaljaiswalbdh/Solved_leetcode_ques_/tree/master/1657-determine-if-two-strings-are-close) |
 | [1704-determine-if-string-halves-are-alike](https://github.com/payaljaiswalbdh/Solved_leetcode_ques_/tree/master/1704-determine-if-string-halves-are-alike) |
 | [3517-smallest-palindromic-rearrangement-i](https://github.com/payaljaiswalbdh/Solved_leetcode_ques_/tree/master/3517-smallest-palindromic-rearrangement-i) |
@@ -156,6 +158,7 @@
 | [0187-repeated-dna-sequences](https://github.com/payaljaiswalbdh/Solved_leetcode_ques_/tree/master/0187-repeated-dna-sequences) |
 | [0290-word-pattern](https://github.com/payaljaiswalbdh/Solved_leetcode_ques_/tree/master/0290-word-pattern) |
 | [0347-top-k-frequent-elements](https://github.com/payaljaiswalbdh/Solved_leetcode_ques_/tree/master/0347-top-k-frequent-elements) |
+| [0387-first-unique-character-in-a-string](https://github.com/payaljaiswalbdh/Solved_leetcode_ques_/tree/master/0387-first-unique-character-in-a-string) |
 | [0395-longest-substring-with-at-least-k-repeating-characters](https://github.com/payaljaiswalbdh/Solved_leetcode_ques_/tree/master/0395-longest-substring-with-at-least-k-repeating-characters) |
 | [0424-longest-repeating-character-replacement](https://github.com/payaljaiswalbdh/Solved_leetcode_ques_/tree/master/0424-longest-repeating-character-replacement) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/payaljaiswalbdh/Solved_leetcode_ques_/tree/master/0438-find-all-anagrams-in-a-string) |
@@ -470,6 +473,7 @@
 |  |
 | ------- |
 | [0232-implement-queue-using-stacks](https://github.com/payaljaiswalbdh/Solved_leetcode_ques_/tree/master/0232-implement-queue-using-stacks) |
+| [0387-first-unique-character-in-a-string](https://github.com/payaljaiswalbdh/Solved_leetcode_ques_/tree/master/0387-first-unique-character-in-a-string) |
 ## Brainteaser
 |  |
 | ------- |
