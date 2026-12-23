@@ -313,6 +313,7 @@
 | [0114-flatten-binary-tree-to-linked-list](https://github.com/payaljaiswalbdh/Solved_leetcode_ques_/tree/master/0114-flatten-binary-tree-to-linked-list) |
 | [0144-binary-tree-preorder-traversal](https://github.com/payaljaiswalbdh/Solved_leetcode_ques_/tree/master/0144-binary-tree-preorder-traversal) |
 | [0173-binary-search-tree-iterator](https://github.com/payaljaiswalbdh/Solved_leetcode_ques_/tree/master/0173-binary-search-tree-iterator) |
+| [0232-implement-queue-using-stacks](https://github.com/payaljaiswalbdh/Solved_leetcode_ques_/tree/master/0232-implement-queue-using-stacks) |
 | [0394-decode-string](https://github.com/payaljaiswalbdh/Solved_leetcode_ques_/tree/master/0394-decode-string) |
 | [0503-next-greater-element-ii](https://github.com/payaljaiswalbdh/Solved_leetcode_ques_/tree/master/0503-next-greater-element-ii) |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/payaljaiswalbdh/Solved_leetcode_ques_/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
@@ -365,6 +366,7 @@
 | ------- |
 | [0146-lru-cache](https://github.com/payaljaiswalbdh/Solved_leetcode_ques_/tree/master/0146-lru-cache) |
 | [0173-binary-search-tree-iterator](https://github.com/payaljaiswalbdh/Solved_leetcode_ques_/tree/master/0173-binary-search-tree-iterator) |
+| [0232-implement-queue-using-stacks](https://github.com/payaljaiswalbdh/Solved_leetcode_ques_/tree/master/0232-implement-queue-using-stacks) |
 ## Doubly-Linked List
 |  |
 | ------- |
@@ -459,4 +461,8 @@
 |  |
 | ------- |
 | [0279-perfect-squares](https://github.com/payaljaiswalbdh/Solved_leetcode_ques_/tree/master/0279-perfect-squares) |
+## Queue
+|  |
+| ------- |
+| [0232-implement-queue-using-stacks](https://github.com/payaljaiswalbdh/Solved_leetcode_ques_/tree/master/0232-implement-queue-using-stacks) |
 <!---LeetCode Topics End-->
