@@ -90,6 +90,7 @@
 | [0187-repeated-dna-sequences](https://github.com/payaljaiswalbdh/Solved_leetcode_ques_/tree/master/0187-repeated-dna-sequences) |
 | [0257-binary-tree-paths](https://github.com/payaljaiswalbdh/Solved_leetcode_ques_/tree/master/0257-binary-tree-paths) |
 | [0290-word-pattern](https://github.com/payaljaiswalbdh/Solved_leetcode_ques_/tree/master/0290-word-pattern) |
+| [0345-reverse-vowels-of-a-string](https://github.com/payaljaiswalbdh/Solved_leetcode_ques_/tree/master/0345-reverse-vowels-of-a-string) |
 | [0392-is-subsequence](https://github.com/payaljaiswalbdh/Solved_leetcode_ques_/tree/master/0392-is-subsequence) |
 | [0394-decode-string](https://github.com/payaljaiswalbdh/Solved_leetcode_ques_/tree/master/0394-decode-string) |
 | [0395-longest-substring-with-at-least-k-repeating-characters](https://github.com/payaljaiswalbdh/Solved_leetcode_ques_/tree/master/0395-longest-substring-with-at-least-k-repeating-characters) |
@@ -125,6 +126,7 @@
 |  |
 | ------- |
 | [0160-intersection-of-two-linked-lists](https://github.com/payaljaiswalbdh/Solved_leetcode_ques_/tree/master/0160-intersection-of-two-linked-lists) |
+| [0345-reverse-vowels-of-a-string](https://github.com/payaljaiswalbdh/Solved_leetcode_ques_/tree/master/0345-reverse-vowels-of-a-string) |
 | [0392-is-subsequence](https://github.com/payaljaiswalbdh/Solved_leetcode_ques_/tree/master/0392-is-subsequence) |
 | [0443-string-compression](https://github.com/payaljaiswalbdh/Solved_leetcode_ques_/tree/master/0443-string-compression) |
 | [0567-permutation-in-string](https://github.com/payaljaiswalbdh/Solved_leetcode_ques_/tree/master/0567-permutation-in-string) |
