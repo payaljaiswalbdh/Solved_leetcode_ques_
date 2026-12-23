@@ -38,6 +38,7 @@
 | [0012-integer-to-roman](https://github.com/payaljaiswalbdh/Solved_leetcode_ques_/tree/master/0012-integer-to-roman) |
 | [0096-unique-binary-search-trees](https://github.com/payaljaiswalbdh/Solved_leetcode_ques_/tree/master/0096-unique-binary-search-trees) |
 | [0279-perfect-squares](https://github.com/payaljaiswalbdh/Solved_leetcode_ques_/tree/master/0279-perfect-squares) |
+| [0292-nim-game](https://github.com/payaljaiswalbdh/Solved_leetcode_ques_/tree/master/0292-nim-game) |
 | [0368-largest-divisible-subset](https://github.com/payaljaiswalbdh/Solved_leetcode_ques_/tree/master/0368-largest-divisible-subset) |
 | [0628-maximum-product-of-three-numbers](https://github.com/payaljaiswalbdh/Solved_leetcode_ques_/tree/master/0628-maximum-product-of-three-numbers) |
 | [0899-orderly-queue](https://github.com/payaljaiswalbdh/Solved_leetcode_ques_/tree/master/0899-orderly-queue) |
@@ -467,4 +468,24 @@
 |  |
 | ------- |
 | [0232-implement-queue-using-stacks](https://github.com/payaljaiswalbdh/Solved_leetcode_ques_/tree/master/0232-implement-queue-using-stacks) |
+## Brainteaser
+|  |
+| ------- |
+| [0292-nim-game](https://github.com/payaljaiswalbdh/Solved_leetcode_ques_/tree/master/0292-nim-game) |
+## Minimax
+|  |
+| ------- |
+| [0292-nim-game](https://github.com/payaljaiswalbdh/Solved_leetcode_ques_/tree/master/0292-nim-game) |
+## Game Theory
+|  |
+| ------- |
+| [0292-nim-game](https://github.com/payaljaiswalbdh/Solved_leetcode_ques_/tree/master/0292-nim-game) |
+## Nim Game
+|  |
+| ------- |
+| [0292-nim-game](https://github.com/payaljaiswalbdh/Solved_leetcode_ques_/tree/master/0292-nim-game) |
+## Impartial Game
+|  |
+| ------- |
+| [0292-nim-game](https://github.com/payaljaiswalbdh/Solved_leetcode_ques_/tree/master/0292-nim-game) |
 <!---LeetCode Topics End-->
