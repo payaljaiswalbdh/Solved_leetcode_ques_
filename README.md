@@ -88,6 +88,7 @@
 | [0093-restore-ip-addresses](https://github.com/payaljaiswalbdh/Solved_leetcode_ques_/tree/master/0093-restore-ip-addresses) |
 | [0187-repeated-dna-sequences](https://github.com/payaljaiswalbdh/Solved_leetcode_ques_/tree/master/0187-repeated-dna-sequences) |
 | [0257-binary-tree-paths](https://github.com/payaljaiswalbdh/Solved_leetcode_ques_/tree/master/0257-binary-tree-paths) |
+| [0290-word-pattern](https://github.com/payaljaiswalbdh/Solved_leetcode_ques_/tree/master/0290-word-pattern) |
 | [0392-is-subsequence](https://github.com/payaljaiswalbdh/Solved_leetcode_ques_/tree/master/0392-is-subsequence) |
 | [0394-decode-string](https://github.com/payaljaiswalbdh/Solved_leetcode_ques_/tree/master/0394-decode-string) |
 | [0395-longest-substring-with-at-least-k-repeating-characters](https://github.com/payaljaiswalbdh/Solved_leetcode_ques_/tree/master/0395-longest-substring-with-at-least-k-repeating-characters) |
@@ -150,6 +151,7 @@
 | [0146-lru-cache](https://github.com/payaljaiswalbdh/Solved_leetcode_ques_/tree/master/0146-lru-cache) |
 | [0160-intersection-of-two-linked-lists](https://github.com/payaljaiswalbdh/Solved_leetcode_ques_/tree/master/0160-intersection-of-two-linked-lists) |
 | [0187-repeated-dna-sequences](https://github.com/payaljaiswalbdh/Solved_leetcode_ques_/tree/master/0187-repeated-dna-sequences) |
+| [0290-word-pattern](https://github.com/payaljaiswalbdh/Solved_leetcode_ques_/tree/master/0290-word-pattern) |
 | [0347-top-k-frequent-elements](https://github.com/payaljaiswalbdh/Solved_leetcode_ques_/tree/master/0347-top-k-frequent-elements) |
 | [0395-longest-substring-with-at-least-k-repeating-characters](https://github.com/payaljaiswalbdh/Solved_leetcode_ques_/tree/master/0395-longest-substring-with-at-least-k-repeating-characters) |
 | [0424-longest-repeating-character-replacement](https://github.com/payaljaiswalbdh/Solved_leetcode_ques_/tree/master/0424-longest-repeating-character-replacement) |
