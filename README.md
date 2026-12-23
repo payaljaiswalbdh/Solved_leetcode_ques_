@@ -120,6 +120,7 @@
 ## Two Pointers
 |  |
 | ------- |
+| [0160-intersection-of-two-linked-lists](https://github.com/payaljaiswalbdh/Solved_leetcode_ques_/tree/master/0160-intersection-of-two-linked-lists) |
 | [0392-is-subsequence](https://github.com/payaljaiswalbdh/Solved_leetcode_ques_/tree/master/0392-is-subsequence) |
 | [0443-string-compression](https://github.com/payaljaiswalbdh/Solved_leetcode_ques_/tree/master/0443-string-compression) |
 | [0567-permutation-in-string](https://github.com/payaljaiswalbdh/Solved_leetcode_ques_/tree/master/0567-permutation-in-string) |
@@ -145,6 +146,7 @@
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/payaljaiswalbdh/Solved_leetcode_ques_/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/payaljaiswalbdh/Solved_leetcode_ques_/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
 | [0146-lru-cache](https://github.com/payaljaiswalbdh/Solved_leetcode_ques_/tree/master/0146-lru-cache) |
+| [0160-intersection-of-two-linked-lists](https://github.com/payaljaiswalbdh/Solved_leetcode_ques_/tree/master/0160-intersection-of-two-linked-lists) |
 | [0187-repeated-dna-sequences](https://github.com/payaljaiswalbdh/Solved_leetcode_ques_/tree/master/0187-repeated-dna-sequences) |
 | [0347-top-k-frequent-elements](https://github.com/payaljaiswalbdh/Solved_leetcode_ques_/tree/master/0347-top-k-frequent-elements) |
 | [0395-longest-substring-with-at-least-k-repeating-characters](https://github.com/payaljaiswalbdh/Solved_leetcode_ques_/tree/master/0395-longest-substring-with-at-least-k-repeating-characters) |
@@ -355,6 +357,7 @@
 | ------- |
 | [0114-flatten-binary-tree-to-linked-list](https://github.com/payaljaiswalbdh/Solved_leetcode_ques_/tree/master/0114-flatten-binary-tree-to-linked-list) |
 | [0146-lru-cache](https://github.com/payaljaiswalbdh/Solved_leetcode_ques_/tree/master/0146-lru-cache) |
+| [0160-intersection-of-two-linked-lists](https://github.com/payaljaiswalbdh/Solved_leetcode_ques_/tree/master/0160-intersection-of-two-linked-lists) |
 ## Design
 |  |
 | ------- |
