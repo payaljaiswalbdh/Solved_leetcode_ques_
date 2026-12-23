@@ -131,6 +131,7 @@
 | [0100-same-tree](https://github.com/payaljaiswalbdh/Solved_leetcode_ques_/tree/master/0100-same-tree) |
 | [0101-symmetric-tree](https://github.com/payaljaiswalbdh/Solved_leetcode_ques_/tree/master/0101-symmetric-tree) |
 | [0102-binary-tree-level-order-traversal](https://github.com/payaljaiswalbdh/Solved_leetcode_ques_/tree/master/0102-binary-tree-level-order-traversal) |
+| [0112-path-sum](https://github.com/payaljaiswalbdh/Solved_leetcode_ques_/tree/master/0112-path-sum) |
 | [0199-binary-tree-right-side-view](https://github.com/payaljaiswalbdh/Solved_leetcode_ques_/tree/master/0199-binary-tree-right-side-view) |
 | [0279-perfect-squares](https://github.com/payaljaiswalbdh/Solved_leetcode_ques_/tree/master/0279-perfect-squares) |
 | [0322-coin-change](https://github.com/payaljaiswalbdh/Solved_leetcode_ques_/tree/master/0322-coin-change) |
@@ -170,6 +171,7 @@
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/payaljaiswalbdh/Solved_leetcode_ques_/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/payaljaiswalbdh/Solved_leetcode_ques_/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0110-balanced-binary-tree](https://github.com/payaljaiswalbdh/Solved_leetcode_ques_/tree/master/0110-balanced-binary-tree) |
+| [0112-path-sum](https://github.com/payaljaiswalbdh/Solved_leetcode_ques_/tree/master/0112-path-sum) |
 | [0113-path-sum-ii](https://github.com/payaljaiswalbdh/Solved_leetcode_ques_/tree/master/0113-path-sum-ii) |
 | [0114-flatten-binary-tree-to-linked-list](https://github.com/payaljaiswalbdh/Solved_leetcode_ques_/tree/master/0114-flatten-binary-tree-to-linked-list) |
 | [0144-binary-tree-preorder-traversal](https://github.com/payaljaiswalbdh/Solved_leetcode_ques_/tree/master/0144-binary-tree-preorder-traversal) |
@@ -214,6 +216,7 @@
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/payaljaiswalbdh/Solved_leetcode_ques_/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/payaljaiswalbdh/Solved_leetcode_ques_/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0110-balanced-binary-tree](https://github.com/payaljaiswalbdh/Solved_leetcode_ques_/tree/master/0110-balanced-binary-tree) |
+| [0112-path-sum](https://github.com/payaljaiswalbdh/Solved_leetcode_ques_/tree/master/0112-path-sum) |
 | [0113-path-sum-ii](https://github.com/payaljaiswalbdh/Solved_leetcode_ques_/tree/master/0113-path-sum-ii) |
 | [0114-flatten-binary-tree-to-linked-list](https://github.com/payaljaiswalbdh/Solved_leetcode_ques_/tree/master/0114-flatten-binary-tree-to-linked-list) |
 | [0144-binary-tree-preorder-traversal](https://github.com/payaljaiswalbdh/Solved_leetcode_ques_/tree/master/0144-binary-tree-preorder-traversal) |
@@ -321,6 +324,7 @@
 | [0100-same-tree](https://github.com/payaljaiswalbdh/Solved_leetcode_ques_/tree/master/0100-same-tree) |
 | [0101-symmetric-tree](https://github.com/payaljaiswalbdh/Solved_leetcode_ques_/tree/master/0101-symmetric-tree) |
 | [0110-balanced-binary-tree](https://github.com/payaljaiswalbdh/Solved_leetcode_ques_/tree/master/0110-balanced-binary-tree) |
+| [0112-path-sum](https://github.com/payaljaiswalbdh/Solved_leetcode_ques_/tree/master/0112-path-sum) |
 | [0113-path-sum-ii](https://github.com/payaljaiswalbdh/Solved_leetcode_ques_/tree/master/0113-path-sum-ii) |
 | [0114-flatten-binary-tree-to-linked-list](https://github.com/payaljaiswalbdh/Solved_leetcode_ques_/tree/master/0114-flatten-binary-tree-to-linked-list) |
 | [0144-binary-tree-preorder-traversal](https://github.com/payaljaiswalbdh/Solved_leetcode_ques_/tree/master/0144-binary-tree-preorder-traversal) |
