@@ -99,6 +99,7 @@
 | [0424-longest-repeating-character-replacement](https://github.com/payaljaiswalbdh/Solved_leetcode_ques_/tree/master/0424-longest-repeating-character-replacement) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/payaljaiswalbdh/Solved_leetcode_ques_/tree/master/0438-find-all-anagrams-in-a-string) |
 | [0443-string-compression](https://github.com/payaljaiswalbdh/Solved_leetcode_ques_/tree/master/0443-string-compression) |
+| [0459-repeated-substring-pattern](https://github.com/payaljaiswalbdh/Solved_leetcode_ques_/tree/master/0459-repeated-substring-pattern) |
 | [0474-ones-and-zeroes](https://github.com/payaljaiswalbdh/Solved_leetcode_ques_/tree/master/0474-ones-and-zeroes) |
 | [0520-detect-capital](https://github.com/payaljaiswalbdh/Solved_leetcode_ques_/tree/master/0520-detect-capital) |
 | [0567-permutation-in-string](https://github.com/payaljaiswalbdh/Solved_leetcode_ques_/tree/master/0567-permutation-in-string) |
@@ -303,6 +304,7 @@
 |  |
 | ------- |
 | [0187-repeated-dna-sequences](https://github.com/payaljaiswalbdh/Solved_leetcode_ques_/tree/master/0187-repeated-dna-sequences) |
+| [0459-repeated-substring-pattern](https://github.com/payaljaiswalbdh/Solved_leetcode_ques_/tree/master/0459-repeated-substring-pattern) |
 ## Boyer–Moore String-Search Algorithm
 |  |
 | ------- |
@@ -501,4 +503,12 @@
 |  |
 | ------- |
 | [0292-nim-game](https://github.com/payaljaiswalbdh/Solved_leetcode_ques_/tree/master/0292-nim-game) |
+## String Matching
+|  |
+| ------- |
+| [0459-repeated-substring-pattern](https://github.com/payaljaiswalbdh/Solved_leetcode_ques_/tree/master/0459-repeated-substring-pattern) |
+## Knuth–Morris–Pratt Algorithm
+|  |
+| ------- |
+| [0459-repeated-substring-pattern](https://github.com/payaljaiswalbdh/Solved_leetcode_ques_/tree/master/0459-repeated-substring-pattern) |
 <!---LeetCode Topics End-->
